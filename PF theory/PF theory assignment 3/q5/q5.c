@@ -32,7 +32,7 @@ int main(){
                 int newleft = 2*N-2;
                 int newright =N;
 
-                for (int k =0; k<(4*N-3); k++){ // mid bottom
+                for (int k =0; k<(4*N-3); k++){
                     // if (newleft<0 || newleft>4*N-3){
                     //     break;
                     // }
