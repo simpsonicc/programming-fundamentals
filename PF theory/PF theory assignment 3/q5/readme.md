@@ -1,1 +1,18 @@
+### Name: 
+Omer Aboya
+
+### Student ID:
+26K-0014
+
+### Section:
+BS-AI 1A
+
+## Output 
+<img width="1970" height="995" alt="image" src="https://github.com/user-attachments/assets/899a3d50-5fd8-4023-9fc3-a19922f4f351" />
+<img width="1992" height="1520" alt="image" src="https://github.com/user-attachments/assets/8b1e98d3-6adf-40fd-b471-cecc5186fbe3" />
+<img width="2070" height="1545" alt="image" src="https://github.com/user-attachments/assets/479b1482-2813-4c91-bf3b-cdb1fb2b322c" />
+
+
+## Working and flowchart
+
 
