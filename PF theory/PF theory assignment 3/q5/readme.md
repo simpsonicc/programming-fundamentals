@@ -14,5 +14,7 @@ BS-AI 1A
 
 
 ## Working and flowchart
+<img width="1060" height="1490" alt="image" src="https://github.com/user-attachments/assets/37fb7e90-e0e4-4704-9fc0-56aee314b2aa" />
+<img width="857" height="1075" alt="image" src="https://github.com/user-attachments/assets/2d4e1ffe-0523-4d34-a766-9245b63b0588" />
 
 
