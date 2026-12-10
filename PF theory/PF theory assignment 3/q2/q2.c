@@ -82,14 +82,13 @@ int main(){
             printf("%.2f\n", sqrt(trealptr[0][i][j]*trealptr[0][i][j]+ timgptr[0][i][j]*timgptr[0][i][j]));
         }
     }
-
     for (int i =0; i<N; i++){
         free(realptr[i]);
         free(trealptr[i]);
         free(imgptr[i]);
         free(timgptr[i]);
     }
-
+    
     free(img);
     free(real);
     free(treal);
@@ -122,23 +121,23 @@ void fft1D(float *real, float *imag, int N){ // performs a 1d fft on an array of
     free(treal);
     free(timg);
 }
-// Performs a 2D FFT on an N x N sheet using mapped row pointers
+// performs a 2d fft on an n*n sheet using mapped row pointers
 void fft2D(float **real_sheet, float **imag_sheet, int N) {
-// 1. Apply 1D-FFT along all rows
+// 1. Applying 1d fft on all rows
 for (int i = 0; i < N; i++) {
         fft1D(real_sheet[i], imag_sheet[i], N);
     }
-    // 2. Apply 1D-FFT along all columns by extracting column data into temporary arrays
+    // 2. Apply 1d fft along all columns by extracting column data into temp arrays
     float *tempr = (float *)calloc(N, sizeof(float));
     float *tempi = (float *)calloc(N, sizeof(float));
 
-    for (int i = 0; i<N;i++){ // i picks column
-        for (int j = 0; j<N; j++){ // j goes down the rows to copy that column
+    for (int i = 0; i<N;i++){ 
+        for (int j = 0; j<N; j++){ 
             tempr[j] = real_sheet[j][i];
             tempi[j] = imag_sheet[j][i];
         }
         fft1D(tempr, tempi, N);
-        for (int j = 0; j<N; j++){ // paste it back into the column
+        for (int j = 0; j<N; j++){ // put it back into the column
             real_sheet[j][i] = tempr[j];
             imag_sheet[j][i] = tempi[j];
         }
